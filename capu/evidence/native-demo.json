@@ -1,0 +1,2310 @@
+{
+  "schema": "capu-probe-result-v1",
+  "transport": "native_process_emulation",
+  "source_commit": "ca2856d5e20fc324eae9972293a6a8bf22a8ddc1",
+  "source_sha256": "e08db632b6a1a391a26b9c921abfaa1a020331937d95683c1a409632747cc0c2",
+  "workload": "scripted-protocol-fixture",
+  "learned_policy_loaded": false,
+  "hardware_verified": false,
+  "physical_actuation": false,
+  "simulator_scope": "hash-verified source step/observation methods in a deterministic fixture",
+  "guarded_vessel_index": 0,
+  "fleet_vessels": 2,
+  "ports": 3,
+  "matched_steps": 60,
+  "observation_and_reward_parity": true,
+  "source_fixture_trace_sha256": "a3a9fc8444a63e50131dae1576d3a10d85b984b8903ace3c59b815991f77a8c7",
+  "timing_scope": "host end-to-end process/serial round trip; not inference time or worst-case proof",
+  "timing_ms": {
+    "median": 0.0698055,
+    "p95": 0.120031,
+    "max_observed": 0.156837
+  },
+  "response_budget_ms": 100,
+  "max_observation_age_ms": 100,
+  "power_measured": false,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "trace": [
+    {
+      "step": 0,
+      "joint_scripted_action": [
+        3.0,
+        7.0
+      ],
+      "decision": {
+        "sequence": 1,
+        "vessel_index": 0,
+        "step": 0,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 3
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        0.5,
+        0.35839998722076416,
+        0.0,
+        92.0,
+        8.0,
+        2.0,
+        -1.0,
+        2.0,
+        0.75,
+        1.9682999849319458,
+        0.0,
+        111.5,
+        13.5,
+        2.32669997215271,
+        59.0
+      ],
+      "round_trip_ns": 156837
+    },
+    {
+      "step": 1,
+      "joint_scripted_action": [
+        4.0,
+        8.0
+      ],
+      "decision": {
+        "sequence": 2,
+        "vessel_index": 0,
+        "step": 1,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 4
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        0.75,
+        1.5679999589920044,
+        0.0,
+        80.0,
+        8.0,
+        2.0,
+        -1.0,
+        2.0,
+        1.0,
+        6.633900165557861,
+        0.0,
+        93.5,
+        13.5,
+        8.201899528503418,
+        58.0
+      ],
+      "round_trip_ns": 93931
+    },
+    {
+      "step": 2,
+      "joint_scripted_action": [
+        5.0,
+        6.0
+      ],
+      "decision": {
+        "sequence": 3,
+        "vessel_index": 0,
+        "step": 2,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 5
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        1.0,
+        4.435200214385986,
+        0.0,
+        64.0,
+        8.0,
+        2.0,
+        -1.0,
+        2.0,
+        0.5,
+        7.217100143432617,
+        0.0,
+        84.5,
+        13.5,
+        11.652299880981445,
+        57.0
+      ],
+      "round_trip_ns": 83586
+    },
+    {
+      "step": 3,
+      "joint_scripted_action": [
+        3.0,
+        7.0
+      ],
+      "decision": {
+        "sequence": 4,
+        "vessel_index": 0,
+        "step": 3,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 3
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        0.5,
+        4.793600082397461,
+        0.0,
+        56.0,
+        8.0,
+        2.0,
+        -1.0,
+        2.0,
+        0.75,
+        9.185400009155273,
+        0.0,
+        71.0,
+        13.5,
+        13.979000091552734,
+        56.0
+      ],
+      "round_trip_ns": 83997
+    },
+    {
+      "step": 4,
+      "joint_scripted_action": [
+        4.0,
+        8.0
+      ],
+      "decision": {
+        "sequence": 5,
+        "vessel_index": 0,
+        "step": 4,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 4
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        0.75,
+        6.003200054168701,
+        0.0,
+        44.0,
+        8.0,
+        2.0,
+        -1.0,
+        2.0,
+        1.0,
+        13.85099983215332,
+        0.0,
+        53.0,
+        13.5,
+        19.85420036315918,
+        55.0
+      ],
+      "round_trip_ns": 88654
+    },
+    {
+      "step": 5,
+      "joint_scripted_action": [
+        5.0,
+        6.0
+      ],
+      "decision": {
+        "sequence": 6,
+        "vessel_index": 0,
+        "step": 5,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 5
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        1.0,
+        8.870400428771973,
+        0.0,
+        28.0,
+        8.0,
+        2.0,
+        -1.0,
+        2.0,
+        0.5,
+        14.434200286865234,
+        0.0,
+        44.0,
+        13.5,
+        23.30459976196289,
+        54.0
+      ],
+      "round_trip_ns": 59620
+    },
+    {
+      "step": 6,
+      "joint_scripted_action": [
+        3.0,
+        7.0
+      ],
+      "decision": {
+        "sequence": 7,
+        "vessel_index": 0,
+        "step": 6,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 3
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        0.5,
+        9.228799819946289,
+        0.0,
+        20.0,
+        8.0,
+        2.0,
+        -1.0,
+        2.0,
+        0.75,
+        16.40250015258789,
+        0.0,
+        30.5,
+        13.5,
+        25.63129997253418,
+        53.0
+      ],
+      "round_trip_ns": 73662
+    },
+    {
+      "step": 7,
+      "joint_scripted_action": [
+        4.0,
+        8.0
+      ],
+      "decision": {
+        "sequence": 8,
+        "vessel_index": 0,
+        "step": 7,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 4
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        0.75,
+        10.438400268554688,
+        0.0,
+        8.0,
+        8.0,
+        2.0,
+        -1.0,
+        2.0,
+        1.0,
+        21.068099975585938,
+        0.0,
+        12.5,
+        13.5,
+        31.506500244140625,
+        52.0
+      ],
+      "round_trip_ns": 73341
+    },
+    {
+      "step": 8,
+      "joint_scripted_action": [
+        5.0,
+        6.0
+      ],
+      "decision": {
+        "sequence": 9,
+        "vessel_index": 0,
+        "step": 8,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 5
+      },
+      "source_observation_after": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        13.3056001663208,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        -1.0,
+        2.0,
+        0.5,
+        21.65130043029785,
+        0.0,
+        3.5,
+        13.5,
+        34.95690155029297,
+        51.0
+      ],
+      "round_trip_ns": 66380
+    },
+    {
+      "step": 9,
+      "joint_scripted_action": [
+        3.0,
+        7.0
+      ],
+      "decision": {
+        "sequence": 10,
+        "vessel_index": 0,
+        "step": 9,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 3
+      },
+      "source_observation_after": [
+        0.0,
+        1.0,
+        1.0,
+        0.5,
+        14.02239990234375,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        2.0,
+        0.75,
+        23.619600296020508,
+        0.0,
+        0.0,
+        0.0,
+        37.641998291015625,
+        50.0
+      ],
+      "round_trip_ns": 60451
+    },
+    {
+      "step": 10,
+      "joint_scripted_action": [
+        7.0,
+        2.0
+      ],
+      "decision": {
+        "sequence": 11,
+        "vessel_index": 0,
+        "step": 10,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 7
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        0.75,
+        15.232000350952148,
+        0.0,
+        113.0,
+        12.0,
+        2.0,
+        -1.0,
+        0.0,
+        1.0,
+        28.285200119018555,
+        0.0,
+        132.0,
+        18.0,
+        43.5172004699707,
+        49.0
+      ],
+      "round_trip_ns": 109335
+    },
+    {
+      "step": 11,
+      "joint_scripted_action": [
+        8.0,
+        0.0
+      ],
+      "decision": {
+        "sequence": 12,
+        "vessel_index": 0,
+        "step": 11,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 8
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        1.0,
+        18.099199295043945,
+        0.0,
+        97.0,
+        12.0,
+        2.0,
+        -1.0,
+        0.0,
+        0.5,
+        28.86840057373047,
+        0.0,
+        123.0,
+        18.0,
+        46.96760177612305,
+        48.0
+      ],
+      "round_trip_ns": 65209
+    },
+    {
+      "step": 12,
+      "joint_scripted_action": [
+        6.0,
+        1.0
+      ],
+      "decision": {
+        "sequence": 13,
+        "vessel_index": 0,
+        "step": 12,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 6
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        0.5,
+        18.457599639892578,
+        0.0,
+        89.0,
+        12.0,
+        2.0,
+        -1.0,
+        0.0,
+        0.75,
+        30.836700439453125,
+        0.0,
+        109.5,
+        18.0,
+        49.2943000793457,
+        47.0
+      ],
+      "round_trip_ns": 73391
+    },
+    {
+      "step": 13,
+      "joint_scripted_action": [
+        7.0,
+        2.0
+      ],
+      "decision": {
+        "sequence": 14,
+        "vessel_index": 0,
+        "step": 13,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 7
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        0.75,
+        19.667200088500977,
+        0.0,
+        77.0,
+        12.0,
+        2.0,
+        -1.0,
+        0.0,
+        1.0,
+        35.50230026245117,
+        0.0,
+        91.5,
+        18.0,
+        55.169498443603516,
+        46.0
+      ],
+      "round_trip_ns": 67201
+    },
+    {
+      "step": 14,
+      "joint_scripted_action": [
+        8.0,
+        0.0
+      ],
+      "decision": {
+        "sequence": 15,
+        "vessel_index": 0,
+        "step": 14,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 8
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        1.0,
+        22.534400939941406,
+        0.0,
+        61.0,
+        12.0,
+        2.0,
+        -1.0,
+        0.0,
+        0.5,
+        36.08549880981445,
+        0.0,
+        82.5,
+        18.0,
+        58.61989974975586,
+        45.0
+      ],
+      "round_trip_ns": 66530
+    },
+    {
+      "step": 15,
+      "joint_scripted_action": [
+        6.0,
+        1.0
+      ],
+      "decision": {
+        "sequence": 16,
+        "vessel_index": 0,
+        "step": 15,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 6
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        0.5,
+        22.892799377441406,
+        0.0,
+        53.0,
+        12.0,
+        2.0,
+        -1.0,
+        0.0,
+        0.75,
+        38.05379867553711,
+        0.0,
+        69.0,
+        18.0,
+        60.94660186767578,
+        44.0
+      ],
+      "round_trip_ns": 64788
+    },
+    {
+      "step": 16,
+      "joint_scripted_action": [
+        7.0,
+        2.0
+      ],
+      "decision": {
+        "sequence": 17,
+        "vessel_index": 0,
+        "step": 16,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 7
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        0.75,
+        24.102399826049805,
+        0.0,
+        41.0,
+        12.0,
+        2.0,
+        -1.0,
+        0.0,
+        1.0,
+        42.719398498535156,
+        0.0,
+        51.0,
+        18.0,
+        66.8218002319336,
+        43.0
+      ],
+      "round_trip_ns": 120031
+    },
+    {
+      "step": 17,
+      "joint_scripted_action": [
+        8.0,
+        0.0
+      ],
+      "decision": {
+        "sequence": 18,
+        "vessel_index": 0,
+        "step": 17,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 8
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        1.0,
+        26.969600677490234,
+        0.0,
+        25.0,
+        12.0,
+        2.0,
+        -1.0,
+        0.0,
+        0.5,
+        43.3026008605957,
+        0.0,
+        42.0,
+        18.0,
+        70.27220153808594,
+        42.0
+      ],
+      "round_trip_ns": 68684
+    },
+    {
+      "step": 18,
+      "joint_scripted_action": [
+        6.0,
+        1.0
+      ],
+      "decision": {
+        "sequence": 19,
+        "vessel_index": 0,
+        "step": 18,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 6
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        0.5,
+        27.327999114990234,
+        0.0,
+        17.0,
+        12.0,
+        2.0,
+        -1.0,
+        0.0,
+        0.75,
+        45.27090072631836,
+        0.0,
+        28.5,
+        18.0,
+        72.5988998413086,
+        41.0
+      ],
+      "round_trip_ns": 75644
+    },
+    {
+      "step": 19,
+      "joint_scripted_action": [
+        7.0,
+        2.0
+      ],
+      "decision": {
+        "sequence": 20,
+        "vessel_index": 0,
+        "step": 19,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 7
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        0.75,
+        28.537599563598633,
+        0.0,
+        5.0,
+        12.0,
+        2.0,
+        -1.0,
+        0.0,
+        1.0,
+        49.936500549316406,
+        0.0,
+        10.5,
+        18.0,
+        78.4740982055664,
+        40.0
+      ],
+      "round_trip_ns": 70547
+    },
+    {
+      "step": 20,
+      "joint_scripted_action": [
+        2.0,
+        3.0
+      ],
+      "decision": {
+        "sequence": 21,
+        "vessel_index": 0,
+        "step": 20,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 0,
+        "effective_destination": 2,
+        "action_code": 2
+      },
+      "source_observation_after": [
+        0.0,
+        2.0,
+        0.0,
+        1.0,
+        31.404800415039062,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        -1.0,
+        1.0,
+        0.5,
+        50.51969909667969,
+        0.0,
+        1.5,
+        18.0,
+        81.92449951171875,
+        39.0
+      ],
+      "round_trip_ns": 59049
+    },
+    {
+      "step": 21,
+      "joint_scripted_action": [
+        0.0,
+        4.0
+      ],
+      "decision": {
+        "sequence": 22,
+        "vessel_index": 0,
+        "step": 21,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 0
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        0.5,
+        31.763200759887695,
+        0.0,
+        142.0,
+        8.0,
+        0.0,
+        0.0,
+        1.0,
+        0.75,
+        52.487998962402344,
+        0.0,
+        0.0,
+        0.0,
+        84.2511978149414,
+        38.0
+      ],
+      "round_trip_ns": 73882
+    },
+    {
+      "step": 22,
+      "joint_scripted_action": [
+        1.0,
+        5.0
+      ],
+      "decision": {
+        "sequence": 23,
+        "vessel_index": 0,
+        "step": 22,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 1
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        0.75,
+        32.972801208496094,
+        0.0,
+        130.0,
+        8.0,
+        2.0,
+        -1.0,
+        1.0,
+        1.0,
+        57.15359878540039,
+        0.0,
+        82.0,
+        18.0,
+        90.12640380859375,
+        37.0
+      ],
+      "round_trip_ns": 67022
+    },
+    {
+      "step": 23,
+      "joint_scripted_action": [
+        2.0,
+        3.0
+      ],
+      "decision": {
+        "sequence": 24,
+        "vessel_index": 0,
+        "step": 23,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 2
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        1.0,
+        35.84000015258789,
+        0.0,
+        114.0,
+        8.0,
+        2.0,
+        -1.0,
+        1.0,
+        0.5,
+        57.73680114746094,
+        0.0,
+        73.0,
+        18.0,
+        93.57679748535156,
+        36.0
+      ],
+      "round_trip_ns": 80752
+    },
+    {
+      "step": 24,
+      "joint_scripted_action": [
+        0.0,
+        4.0
+      ],
+      "decision": {
+        "sequence": 25,
+        "vessel_index": 0,
+        "step": 24,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 0
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        0.5,
+        36.19839859008789,
+        0.0,
+        106.0,
+        8.0,
+        2.0,
+        -1.0,
+        1.0,
+        0.75,
+        59.705101013183594,
+        0.0,
+        59.5,
+        18.0,
+        95.90350341796875,
+        35.0
+      ],
+      "round_trip_ns": 66851
+    },
+    {
+      "step": 25,
+      "joint_scripted_action": [
+        1.0,
+        5.0
+      ],
+      "decision": {
+        "sequence": 26,
+        "vessel_index": 0,
+        "step": 25,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 1
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        0.75,
+        37.40800094604492,
+        0.0,
+        94.0,
+        8.0,
+        2.0,
+        -1.0,
+        1.0,
+        1.0,
+        64.37069702148438,
+        0.0,
+        41.5,
+        18.0,
+        101.77870178222656,
+        34.0
+      ],
+      "round_trip_ns": 68283
+    },
+    {
+      "step": 26,
+      "joint_scripted_action": [
+        2.0,
+        3.0
+      ],
+      "decision": {
+        "sequence": 27,
+        "vessel_index": 0,
+        "step": 26,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 2
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        1.0,
+        40.27519989013672,
+        0.0,
+        78.0,
+        8.0,
+        2.0,
+        -1.0,
+        1.0,
+        0.5,
+        64.95390319824219,
+        0.0,
+        32.5,
+        18.0,
+        105.2291030883789,
+        33.0
+      ],
+      "round_trip_ns": 69856
+    },
+    {
+      "step": 27,
+      "joint_scripted_action": [
+        0.0,
+        4.0
+      ],
+      "decision": {
+        "sequence": 28,
+        "vessel_index": 0,
+        "step": 27,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 0
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        0.5,
+        40.63359832763672,
+        0.0,
+        70.0,
+        8.0,
+        2.0,
+        -1.0,
+        1.0,
+        0.75,
+        66.92220306396484,
+        0.0,
+        19.0,
+        18.0,
+        107.55580139160156,
+        32.0
+      ],
+      "round_trip_ns": 73361
+    },
+    {
+      "step": 28,
+      "joint_scripted_action": [
+        1.0,
+        5.0
+      ],
+      "decision": {
+        "sequence": 29,
+        "vessel_index": 0,
+        "step": 28,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 1
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        0.75,
+        41.84320068359375,
+        0.0,
+        58.0,
+        8.0,
+        2.0,
+        -1.0,
+        1.0,
+        1.0,
+        71.58779907226562,
+        0.0,
+        1.0,
+        18.0,
+        113.43099975585938,
+        31.0
+      ],
+      "round_trip_ns": 67522
+    },
+    {
+      "step": 29,
+      "joint_scripted_action": [
+        2.0,
+        3.0
+      ],
+      "decision": {
+        "sequence": 30,
+        "vessel_index": 0,
+        "step": 29,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 2
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        1.0,
+        44.71039962768555,
+        0.0,
+        42.0,
+        8.0,
+        0.0,
+        1.0,
+        1.0,
+        0.5,
+        72.1709976196289,
+        0.0,
+        0.0,
+        0.0,
+        116.88140106201172,
+        30.0
+      ],
+      "round_trip_ns": 63927
+    },
+    {
+      "step": 30,
+      "joint_scripted_action": [
+        3.0,
+        7.0
+      ],
+      "decision": {
+        "sequence": 31,
+        "vessel_index": 0,
+        "step": 30,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 1,
+        "effective_destination": 0,
+        "action_code": 3
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        0.5,
+        45.06880187988281,
+        0.0,
+        34.0,
+        8.0,
+        2.0,
+        -1.0,
+        2.0,
+        0.75,
+        74.13929748535156,
+        0.0,
+        111.5,
+        13.5,
+        119.20809936523438,
+        29.0
+      ],
+      "round_trip_ns": 58579
+    },
+    {
+      "step": 31,
+      "joint_scripted_action": [
+        4.0,
+        8.0
+      ],
+      "decision": {
+        "sequence": 32,
+        "vessel_index": 0,
+        "step": 31,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 1,
+        "effective_destination": 0,
+        "action_code": 4
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        0.75,
+        46.27840042114258,
+        0.0,
+        22.0,
+        8.0,
+        2.0,
+        -1.0,
+        2.0,
+        1.0,
+        78.80490112304688,
+        0.0,
+        93.5,
+        13.5,
+        125.08329772949219,
+        28.0
+      ],
+      "round_trip_ns": 64357
+    },
+    {
+      "step": 32,
+      "joint_scripted_action": [
+        5.0,
+        6.0
+      ],
+      "decision": {
+        "sequence": 33,
+        "vessel_index": 0,
+        "step": 32,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 1,
+        "effective_destination": 0,
+        "action_code": 5
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        1.0,
+        49.145599365234375,
+        0.0,
+        6.0,
+        8.0,
+        2.0,
+        -1.0,
+        2.0,
+        0.5,
+        79.38809967041016,
+        0.0,
+        84.5,
+        13.5,
+        128.53370666503906,
+        27.0
+      ],
+      "round_trip_ns": 74433
+    },
+    {
+      "step": 33,
+      "joint_scripted_action": [
+        3.0,
+        7.0
+      ],
+      "decision": {
+        "sequence": 34,
+        "vessel_index": 0,
+        "step": 33,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 1,
+        "effective_destination": 0,
+        "action_code": 3
+      },
+      "source_observation_after": [
+        0.0,
+        0.0,
+        1.0,
+        0.5,
+        49.50400161743164,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        -1.0,
+        2.0,
+        0.75,
+        81.35639953613281,
+        0.0,
+        71.0,
+        13.5,
+        130.8603973388672,
+        26.0
+      ],
+      "round_trip_ns": 68624
+    },
+    {
+      "step": 34,
+      "joint_scripted_action": [
+        4.0,
+        8.0
+      ],
+      "decision": {
+        "sequence": 35,
+        "vessel_index": 0,
+        "step": 34,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 4
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        0.75,
+        50.713600158691406,
+        0.0,
+        88.0,
+        12.0,
+        2.0,
+        -1.0,
+        2.0,
+        1.0,
+        86.02200317382812,
+        0.0,
+        53.0,
+        13.5,
+        136.735595703125,
+        25.0
+      ],
+      "round_trip_ns": 70627
+    },
+    {
+      "step": 35,
+      "joint_scripted_action": [
+        5.0,
+        6.0
+      ],
+      "decision": {
+        "sequence": 36,
+        "vessel_index": 0,
+        "step": 35,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 5
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        1.0,
+        53.5807991027832,
+        0.0,
+        72.0,
+        12.0,
+        2.0,
+        -1.0,
+        2.0,
+        0.5,
+        86.6052017211914,
+        0.0,
+        44.0,
+        13.5,
+        140.18600463867188,
+        24.0
+      ],
+      "round_trip_ns": 66200
+    },
+    {
+      "step": 36,
+      "joint_scripted_action": [
+        3.0,
+        7.0
+      ],
+      "decision": {
+        "sequence": 37,
+        "vessel_index": 0,
+        "step": 36,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 3
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        0.5,
+        53.93920135498047,
+        0.0,
+        64.0,
+        12.0,
+        2.0,
+        -1.0,
+        2.0,
+        0.75,
+        88.57350158691406,
+        0.0,
+        30.5,
+        13.5,
+        142.5126953125,
+        23.0
+      ],
+      "round_trip_ns": 69755
+    },
+    {
+      "step": 37,
+      "joint_scripted_action": [
+        4.0,
+        8.0
+      ],
+      "decision": {
+        "sequence": 38,
+        "vessel_index": 0,
+        "step": 37,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 4
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        0.75,
+        55.148799896240234,
+        0.0,
+        52.0,
+        12.0,
+        2.0,
+        -1.0,
+        2.0,
+        1.0,
+        93.23909759521484,
+        0.0,
+        12.5,
+        13.5,
+        148.3878936767578,
+        22.0
+      ],
+      "round_trip_ns": 96706
+    },
+    {
+      "step": 38,
+      "joint_scripted_action": [
+        5.0,
+        6.0
+      ],
+      "decision": {
+        "sequence": 39,
+        "vessel_index": 0,
+        "step": 38,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 5
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        1.0,
+        58.01599884033203,
+        0.0,
+        36.0,
+        12.0,
+        2.0,
+        -1.0,
+        2.0,
+        0.5,
+        93.82230377197266,
+        0.0,
+        3.5,
+        13.5,
+        151.8383026123047,
+        21.0
+      ],
+      "round_trip_ns": 63556
+    },
+    {
+      "step": 39,
+      "joint_scripted_action": [
+        3.0,
+        7.0
+      ],
+      "decision": {
+        "sequence": 40,
+        "vessel_index": 0,
+        "step": 39,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 1,
+        "effective_destination": 1,
+        "action_code": 3
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        1.0,
+        0.5,
+        58.3744010925293,
+        0.0,
+        28.0,
+        12.0,
+        0.0,
+        2.0,
+        2.0,
+        0.75,
+        95.79060363769531,
+        0.0,
+        0.0,
+        0.0,
+        154.1649932861328,
+        20.0
+      ],
+      "round_trip_ns": 66811
+    },
+    {
+      "step": 40,
+      "joint_scripted_action": [
+        7.0,
+        2.0
+      ],
+      "decision": {
+        "sequence": 41,
+        "vessel_index": 0,
+        "step": 40,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 2,
+        "effective_destination": 1,
+        "action_code": 7
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        0.75,
+        59.58399963378906,
+        0.0,
+        16.0,
+        12.0,
+        2.0,
+        -1.0,
+        0.0,
+        1.0,
+        100.4561996459961,
+        0.0,
+        132.0,
+        18.0,
+        160.0402069091797,
+        19.0
+      ],
+      "round_trip_ns": 70757
+    },
+    {
+      "step": 41,
+      "joint_scripted_action": [
+        8.0,
+        0.0
+      ],
+      "decision": {
+        "sequence": 42,
+        "vessel_index": 0,
+        "step": 41,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 2,
+        "effective_destination": 1,
+        "action_code": 8
+      },
+      "source_observation_after": [
+        0.0,
+        1.0,
+        2.0,
+        1.0,
+        62.45119857788086,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        -1.0,
+        0.0,
+        0.5,
+        101.03939819335938,
+        0.0,
+        123.0,
+        18.0,
+        163.4906005859375,
+        18.0
+      ],
+      "round_trip_ns": 98418
+    },
+    {
+      "step": 42,
+      "joint_scripted_action": [
+        6.0,
+        1.0
+      ],
+      "decision": {
+        "sequence": 43,
+        "vessel_index": 0,
+        "step": 42,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 6
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        0.5,
+        62.809600830078125,
+        0.0,
+        117.0,
+        8.0,
+        2.0,
+        -1.0,
+        0.0,
+        0.75,
+        103.00769805908203,
+        0.0,
+        109.5,
+        18.0,
+        165.8173065185547,
+        17.0
+      ],
+      "round_trip_ns": 68623
+    },
+    {
+      "step": 43,
+      "joint_scripted_action": [
+        7.0,
+        2.0
+      ],
+      "decision": {
+        "sequence": 44,
+        "vessel_index": 0,
+        "step": 43,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 7
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        0.75,
+        64.01920318603516,
+        0.0,
+        105.0,
+        8.0,
+        2.0,
+        -1.0,
+        0.0,
+        1.0,
+        107.67330169677734,
+        0.0,
+        91.5,
+        18.0,
+        171.6925048828125,
+        16.0
+      ],
+      "round_trip_ns": 74072
+    },
+    {
+      "step": 44,
+      "joint_scripted_action": [
+        8.0,
+        0.0
+      ],
+      "decision": {
+        "sequence": 45,
+        "vessel_index": 0,
+        "step": 44,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 8
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        1.0,
+        66.88639831542969,
+        0.0,
+        89.0,
+        8.0,
+        2.0,
+        -1.0,
+        0.0,
+        0.5,
+        108.25650024414062,
+        0.0,
+        82.5,
+        18.0,
+        175.1428985595703,
+        15.0
+      ],
+      "round_trip_ns": 69515
+    },
+    {
+      "step": 45,
+      "joint_scripted_action": [
+        6.0,
+        1.0
+      ],
+      "decision": {
+        "sequence": 46,
+        "vessel_index": 0,
+        "step": 45,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 6
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        0.5,
+        67.24479675292969,
+        0.0,
+        81.0,
+        8.0,
+        2.0,
+        -1.0,
+        0.0,
+        0.75,
+        110.22480010986328,
+        0.0,
+        69.0,
+        18.0,
+        177.4696044921875,
+        14.0
+      ],
+      "round_trip_ns": 57788
+    },
+    {
+      "step": 46,
+      "joint_scripted_action": [
+        7.0,
+        2.0
+      ],
+      "decision": {
+        "sequence": 47,
+        "vessel_index": 0,
+        "step": 46,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 7
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        0.75,
+        68.45439910888672,
+        0.0,
+        69.0,
+        8.0,
+        2.0,
+        -1.0,
+        0.0,
+        1.0,
+        114.8904037475586,
+        0.0,
+        51.0,
+        18.0,
+        183.3448028564453,
+        13.0
+      ],
+      "round_trip_ns": 69024
+    },
+    {
+      "step": 47,
+      "joint_scripted_action": [
+        8.0,
+        0.0
+      ],
+      "decision": {
+        "sequence": 48,
+        "vessel_index": 0,
+        "step": 47,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 8
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        1.0,
+        71.32160186767578,
+        0.0,
+        53.0,
+        8.0,
+        2.0,
+        -1.0,
+        0.0,
+        0.5,
+        115.47360229492188,
+        0.0,
+        42.0,
+        18.0,
+        186.79519653320312,
+        12.0
+      ],
+      "round_trip_ns": 64378
+    },
+    {
+      "step": 48,
+      "joint_scripted_action": [
+        6.0,
+        1.0
+      ],
+      "decision": {
+        "sequence": 49,
+        "vessel_index": 0,
+        "step": 48,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 6
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        0.5,
+        71.68000030517578,
+        0.0,
+        45.0,
+        8.0,
+        2.0,
+        -1.0,
+        0.0,
+        0.75,
+        117.44190216064453,
+        0.0,
+        28.5,
+        18.0,
+        189.1219024658203,
+        11.0
+      ],
+      "round_trip_ns": 68323
+    },
+    {
+      "step": 49,
+      "joint_scripted_action": [
+        7.0,
+        2.0
+      ],
+      "decision": {
+        "sequence": 50,
+        "vessel_index": 0,
+        "step": 49,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 2,
+        "effective_destination": 2,
+        "action_code": 7
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        2.0,
+        0.75,
+        72.88960266113281,
+        0.0,
+        33.0,
+        8.0,
+        2.0,
+        -1.0,
+        0.0,
+        1.0,
+        122.10749816894531,
+        0.0,
+        10.5,
+        18.0,
+        194.99710083007812,
+        10.0
+      ],
+      "round_trip_ns": 67983
+    },
+    {
+      "step": 50,
+      "joint_scripted_action": [
+        2.0,
+        3.0
+      ],
+      "decision": {
+        "sequence": 51,
+        "vessel_index": 0,
+        "step": 50,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 0,
+        "effective_destination": 2,
+        "action_code": 2
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        1.0,
+        75.75679779052734,
+        0.0,
+        17.0,
+        8.0,
+        2.0,
+        -1.0,
+        1.0,
+        0.5,
+        122.6906967163086,
+        0.0,
+        1.5,
+        18.0,
+        198.44749450683594,
+        9.0
+      ],
+      "round_trip_ns": 122626
+    },
+    {
+      "step": 51,
+      "joint_scripted_action": [
+        0.0,
+        4.0
+      ],
+      "decision": {
+        "sequence": 52,
+        "vessel_index": 0,
+        "step": 51,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 0,
+        "effective_destination": 2,
+        "action_code": 0
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        0.5,
+        76.11519622802734,
+        0.0,
+        9.0,
+        8.0,
+        0.0,
+        0.0,
+        1.0,
+        0.75,
+        124.65899658203125,
+        0.0,
+        0.0,
+        0.0,
+        200.77420043945312,
+        8.0
+      ],
+      "round_trip_ns": 74273
+    },
+    {
+      "step": 52,
+      "joint_scripted_action": [
+        1.0,
+        5.0
+      ],
+      "decision": {
+        "sequence": 53,
+        "vessel_index": 0,
+        "step": 52,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 0,
+        "effective_destination": 2,
+        "action_code": 1
+      },
+      "source_observation_after": [
+        0.0,
+        2.0,
+        0.0,
+        0.75,
+        77.32479858398438,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        -1.0,
+        1.0,
+        1.0,
+        129.32460021972656,
+        0.0,
+        82.0,
+        18.0,
+        206.64939880371094,
+        7.0
+      ],
+      "round_trip_ns": 70887
+    },
+    {
+      "step": 53,
+      "joint_scripted_action": [
+        2.0,
+        3.0
+      ],
+      "decision": {
+        "sequence": 54,
+        "vessel_index": 0,
+        "step": 53,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 2
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        1.0,
+        80.19200134277344,
+        0.0,
+        134.0,
+        16.0,
+        2.0,
+        -1.0,
+        1.0,
+        0.5,
+        129.90780639648438,
+        0.0,
+        73.0,
+        18.0,
+        210.09979248046875,
+        6.0
+      ],
+      "round_trip_ns": 100452
+    },
+    {
+      "step": 54,
+      "joint_scripted_action": [
+        0.0,
+        4.0
+      ],
+      "decision": {
+        "sequence": 55,
+        "vessel_index": 0,
+        "step": 54,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 0
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        0.5,
+        80.55039978027344,
+        0.0,
+        126.0,
+        16.0,
+        2.0,
+        -1.0,
+        1.0,
+        0.75,
+        131.8760986328125,
+        0.0,
+        59.5,
+        18.0,
+        212.42649841308594,
+        5.0
+      ],
+      "round_trip_ns": 67181
+    },
+    {
+      "step": 55,
+      "joint_scripted_action": [
+        1.0,
+        5.0
+      ],
+      "decision": {
+        "sequence": 56,
+        "vessel_index": 0,
+        "step": 55,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 1
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        0.75,
+        81.76000213623047,
+        0.0,
+        114.0,
+        16.0,
+        2.0,
+        -1.0,
+        1.0,
+        1.0,
+        136.5417022705078,
+        0.0,
+        41.5,
+        18.0,
+        218.30169677734375,
+        4.0
+      ],
+      "round_trip_ns": 100021
+    },
+    {
+      "step": 56,
+      "joint_scripted_action": [
+        2.0,
+        3.0
+      ],
+      "decision": {
+        "sequence": 57,
+        "vessel_index": 0,
+        "step": 56,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 2
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        1.0,
+        84.627197265625,
+        0.0,
+        98.0,
+        16.0,
+        2.0,
+        -1.0,
+        1.0,
+        0.5,
+        137.12489318847656,
+        0.0,
+        32.5,
+        18.0,
+        221.75210571289062,
+        3.0
+      ],
+      "round_trip_ns": 134814
+    },
+    {
+      "step": 57,
+      "joint_scripted_action": [
+        0.0,
+        4.0
+      ],
+      "decision": {
+        "sequence": 58,
+        "vessel_index": 0,
+        "step": 57,
+        "result": "ACCEPT",
+        "speed_index": 0,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 0
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        0.5,
+        84.98560333251953,
+        0.0,
+        90.0,
+        16.0,
+        2.0,
+        -1.0,
+        1.0,
+        0.75,
+        139.09320068359375,
+        0.0,
+        19.0,
+        18.0,
+        224.07879638671875,
+        2.0
+      ],
+      "round_trip_ns": 102535
+    },
+    {
+      "step": 58,
+      "joint_scripted_action": [
+        1.0,
+        5.0
+      ],
+      "decision": {
+        "sequence": 59,
+        "vessel_index": 0,
+        "step": 58,
+        "result": "ACCEPT",
+        "speed_index": 1,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 1
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        0.75,
+        86.19519805908203,
+        0.0,
+        78.0,
+        16.0,
+        2.0,
+        -1.0,
+        1.0,
+        1.0,
+        143.75880432128906,
+        0.0,
+        1.0,
+        18.0,
+        229.95399475097656,
+        1.0
+      ],
+      "round_trip_ns": 63496
+    },
+    {
+      "step": 59,
+      "joint_scripted_action": [
+        2.0,
+        3.0
+      ],
+      "decision": {
+        "sequence": 60,
+        "vessel_index": 0,
+        "step": 59,
+        "result": "ACCEPT",
+        "speed_index": 2,
+        "effective_directive": 0,
+        "effective_destination": 0,
+        "action_code": 2
+      },
+      "source_observation_after": [
+        2.0,
+        -1.0,
+        0.0,
+        1.0,
+        89.0624008178711,
+        0.0,
+        62.0,
+        16.0,
+        0.0,
+        1.0,
+        1.0,
+        0.5,
+        144.3419952392578,
+        0.0,
+        0.0,
+        0.0,
+        233.40440368652344,
+        0.0
+      ],
+      "round_trip_ns": 86310
+    }
+  ]
+}

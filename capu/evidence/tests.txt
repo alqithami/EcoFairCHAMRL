@@ -1,0 +1,52 @@
+test_every_valid_destination_speed_round_trips (test_adapter.ActionDecodingTests.test_every_valid_destination_speed_round_trips) ... ok
+test_invalid_raw_values_never_become_action_zero (test_adapter.ActionDecodingTests.test_invalid_raw_values_never_become_action_zero) ... ok
+test_no_command_is_separate_from_valid_zero (test_adapter.ActionDecodingTests.test_no_command_is_separate_from_valid_zero) ... ok
+test_source_ties_to_even_and_round_then_clamp (test_adapter.ActionDecodingTests.test_source_ties_to_even_and_round_then_clamp) ... ok
+test_active_voyage_survives_changed_directive (test_adapter.HierarchyTests.test_active_voyage_survives_changed_directive) ... ok
+test_destination_is_held_between_high_level_gates (test_adapter.HierarchyTests.test_destination_is_held_between_high_level_gates) ... ok
+test_destination_updates_at_gate (test_adapter.HierarchyTests.test_destination_updates_at_gate) ... ok
+test_invalid_state_or_wire_bounds_rejected (test_adapter.HierarchyTests.test_invalid_state_or_wire_bounds_rejected) ... ok
+test_queue_is_distinct_from_travel (test_adapter.HierarchyTests.test_queue_is_distinct_from_travel) ... ok
+test_zero_masks_are_available_for_rejection_tests (test_adapter.HierarchyTests.test_zero_masks_are_available_for_rejection_tests) ... ok
+test_departure_speed_is_preserved_without_invented_correction (test_adapter.ObservationTests.test_departure_speed_is_preserved_without_invented_correction) ... ok
+test_exact_order_for_idle_and_travel (test_adapter.ObservationTests.test_exact_order_for_idle_and_travel) ... ok
+test_fleet_blocks_then_global_values (test_adapter.ObservationTests.test_fleet_blocks_then_global_values) ... ok
+test_incomplete_nested_and_nonfinite_observations_rejected (test_adapter.ObservationTests.test_incomplete_nested_and_nonfinite_observations_rejected) ... ok
+test_changed_policy_feature_during_exchange_prevents_application (test_host.HostTests.test_changed_policy_feature_during_exchange_prevents_application) ... ok
+test_denied_command_never_advances_source (test_host.HostTests.test_denied_command_never_advances_source) ... ok
+test_environment_change_while_waiting_is_detected (test_host.HostTests.test_environment_change_while_waiting_is_detected) ... ok
+test_invalid_other_vessel_action_cannot_partially_mutate_source (test_host.HostTests.test_invalid_other_vessel_action_cannot_partially_mutate_source) ... ok
+test_invalid_timing_and_session_are_rejected (test_host.HostTests.test_invalid_timing_and_session_are_rejected) ... ok
+test_late_response_is_not_applied_or_retried (test_host.HostTests.test_late_response_is_not_applied_or_retried) ... ok
+test_no_command_sentinel_never_advances_source (test_host.HostTests.test_no_command_sentinel_never_advances_source) ... ok
+test_old_observation_shortens_response_budget (test_host.HostTests.test_old_observation_shortens_response_budget) ... ok
+test_policy_calculation_age_cannot_be_refreshed_by_guard (test_host.HostTests.test_policy_calculation_age_cannot_be_refreshed_by_guard) ... ok
+test_sequence_exhaustion_does_not_wrap (test_host.HostTests.test_sequence_exhaustion_does_not_wrap) ... ok
+test_stale_and_future_observations_do_not_send (test_host.HostTests.test_stale_and_future_observations_do_not_send) ... ok
+test_state_change_between_observation_and_exchange_is_rejected (test_host.HostTests.test_state_change_between_observation_and_exchange_is_rejected) ... ok
+test_timeout_disconnect_and_wrong_reply_end_session (test_host.HostTests.test_timeout_disconnect_and_wrong_reply_end_session) ... ok
+test_valid_zero_can_move_source_vessel (test_host.HostTests.test_valid_zero_can_move_source_vessel) ... ok
+test_active_route_and_future_directive_are_separate (test_protocol.NativeTests.test_active_route_and_future_directive_are_separate) ... ok
+test_all_invalid_payloads_and_zero_masks_fail_closed (test_protocol.NativeTests.test_all_invalid_payloads_and_zero_masks_fail_closed) ... ok
+test_both_active_route_and_new_directive_need_permission (test_protocol.NativeTests.test_both_active_route_and_new_directive_need_permission) ... ok
+test_corrupt_truncated_and_noisy_stream_recovers_without_binding (test_protocol.NativeTests.test_corrupt_truncated_and_noisy_stream_recovers_without_binding) ... ok
+test_first_sequence_must_be_one (test_protocol.NativeTests.test_first_sequence_must_be_one) ... ok
+test_non_gate_request_uses_existing_directive (test_protocol.NativeTests.test_non_gate_request_uses_existing_directive) ... ok
+test_random_valid_states_match_host_reference (test_protocol.NativeTests.test_random_valid_states_match_host_reference) ... ok
+test_replay_session_switch_and_sequence_wrap_are_rejected (test_protocol.NativeTests.test_replay_session_switch_and_sequence_wrap_are_rejected) ... ok
+test_source_action_zero_is_accepted_as_real_command (test_protocol.NativeTests.test_source_action_zero_is_accepted_as_real_command) ... ok
+test_forged_accept_cannot_override_permission_mask (test_protocol.ProtocolTests.test_forged_accept_cannot_override_permission_mask) ... ok
+test_rejection_contains_no_action_including_zero (test_protocol.ProtocolTests.test_rejection_contains_no_action_including_zero) ... ok
+test_response_crc_and_length_are_required (test_protocol.ProtocolTests.test_response_crc_and_length_are_required) ... ok
+test_response_identity_and_semantic_corruption_are_rejected (test_protocol.ProtocolTests.test_response_identity_and_semantic_corruption_are_rejected) ... ok
+test_roundtrip_integer_boundary_fields (test_protocol.ProtocolTests.test_roundtrip_integer_boundary_fields) ... ok
+test_valid_response_matches_expected_decision (test_protocol.ProtocolTests.test_valid_response_matches_expected_decision) ... ok
+test_wire_rejects_float_boolean_and_overflow (test_protocol.ProtocolTests.test_wire_rejects_float_boolean_and_overflow) ... ok
+test_changed_source_is_refused_before_execution (test_source_probe.SourceProbeTests.test_changed_source_is_refused_before_execution) ... ok
+test_observation_order_and_float32_match_exact_source_method (test_source_probe.SourceProbeTests.test_observation_order_and_float32_match_exact_source_method) ... ok
+test_source_speed_observation_is_not_silently_repaired (test_source_probe.SourceProbeTests.test_source_speed_observation_is_not_silently_repaired) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 0.319s
+
+OK

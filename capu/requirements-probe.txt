@@ -1,0 +1,3 @@
+# Only the source-method integration probe needs a third-party package.
+# The adapter, wire protocol, host transport, and portable C core do not.
+numpy==2.3.5

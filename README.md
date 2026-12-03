@@ -5,6 +5,14 @@
 
 This project implements **EcoFair-CH-MARL**, a multi-agent reinforcement learning (MARL) framework designed to simulate and optimize maritime logistics operations. It focuses on achieving simultaneous efficiency, environmental sustainability through real-time emission budgets, and equitable resource distribution via fairness guarantees. The framework incorporates a novel hierarchical control structure within a realistic digital twin environment, addressing complexities and stochasticities inherent in real-world maritime scenarios.
 
+## CAPU hardware prototype
+
+The [CAPU prototype](capu/README.md) adds a source-compatible command adapter,
+a portable C validator, a bounded USB protocol, and an ESP32-S3 firmware target.
+Its native source-method replay is reproducible with `python -m capu.verify`.
+See the [prototype specification](capu/docs/specification.md) for the hardware
+plan and the distinction between interface verification and onboard inference.
+
 ## Table of Contents
 
 1.  [Features](#features)

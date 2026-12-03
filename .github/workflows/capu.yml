@@ -1,0 +1,81 @@
+name: CAPU prototype
+
+on:
+  pull_request:
+    paths:
+      - 'capu/**'
+      - 'EcoFairCHMARL.py'
+      - '.github/workflows/capu.yml'
+  push:
+    branches:
+      - 'feature/capu-*'
+    paths:
+      - 'capu/**'
+      - 'EcoFairCHMARL.py'
+      - '.github/workflows/capu.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: capu-${{ github.head_ref || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check -r capu/requirements-probe.txt
+      - run: python -m capu.verify --output-dir capu-artifacts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: capu-native-${{ github.sha }}
+          path: capu-artifacts/
+          retention-days: 30
+
+  esp32s3-build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cross-compile with pinned ESP-IDF
+        run: >-
+          docker run --rm
+          -v "$GITHUB_WORKSPACE:/project"
+          -w /project/capu/firmware/esp32s3
+          espressif/idf:v5.4.2 idf.py build
+      - name: Record build evidence
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          build = Path('capu/firmware/esp32s3/build')
+          description = json.loads((build/'project_description.json').read_text())
+          receipt = {'scope':'ESP32-S3 cross-build only', 'target':'esp32s3',
+                     'sdk':'v5.4.2', 'idf_ver':description.get('idf_ver'),
+                     'hardware_verified':False, 'binaries':{}}
+          for name in ['capu_guard.bin', 'bootloader/bootloader.bin', 'partition_table/partition-table.bin']:
+              data = (build/name).read_bytes()
+              receipt['binaries'][name] = {'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()}
+          (build/'capu-build-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print(json.dumps(receipt,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: capu-esp32s3-${{ github.sha }}
+          path: |
+            capu/firmware/esp32s3/build/capu_guard.bin
+            capu/firmware/esp32s3/build/capu_guard.elf
+            capu/firmware/esp32s3/build/capu_guard.map
+            capu/firmware/esp32s3/build/bootloader/bootloader.bin
+            capu/firmware/esp32s3/build/partition_table/partition-table.bin
+            capu/firmware/esp32s3/build/flasher_args.json
+            capu/firmware/esp32s3/build/project_description.json
+            capu/firmware/esp32s3/build/capu-build-receipt.json
+          retention-days: 30

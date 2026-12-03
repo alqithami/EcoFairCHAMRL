@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+capu-artifacts/
+capu/firmware/build/
+capu/firmware/esp32s3/build/
+capu/firmware/esp32s3/sdkconfig
+capu/firmware/esp32s3/sdkconfig.old
+capu/firmware/esp32s3/managed_components/
