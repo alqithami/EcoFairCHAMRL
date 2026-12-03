@@ -8,7 +8,7 @@ on:
       - '.github/workflows/capu.yml'
   push:
     branches:
-      - 'feature/capu-*'
+      - 'main'
     paths:
       - 'capu/**'
       - 'EcoFairCHMARL.py'
@@ -19,7 +19,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: capu-${{ github.head_ref || github.ref }}
+  group: capu-${{ github.head_ref || github.ref_name }}
   cancel-in-progress: true
 
 jobs:
@@ -63,7 +63,7 @@ jobs:
           for name in ['capu_guard.bin', 'bootloader/bootloader.bin', 'partition_table/partition-table.bin']:
               data = (build/name).read_bytes()
               receipt['binaries'][name] = {'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()}
-          (build/'capu-build-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          Path('capu-esp32-build-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
           print(json.dumps(receipt,indent=2))
           PY
       - uses: actions/upload-artifact@v4
@@ -77,5 +77,5 @@ jobs:
             capu/firmware/esp32s3/build/partition_table/partition-table.bin
             capu/firmware/esp32s3/build/flasher_args.json
             capu/firmware/esp32s3/build/project_description.json
-            capu/firmware/esp32s3/build/capu-build-receipt.json
+            capu-esp32-build-receipt.json
           retention-days: 30

@@ -2,6 +2,7 @@ __pycache__/
 *.py[cod]
 .venv/
 capu-artifacts/
+capu-esp32-build-receipt.json
 capu/firmware/build/
 capu/firmware/esp32s3/build/
 capu/firmware/esp32s3/sdkconfig
